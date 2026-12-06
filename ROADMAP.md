@@ -1,4 +1,32 @@
-# Roadmap
+# Petunia — Release Pace & Roadmap
+
+[← Back to README](README.md) · [Open issues](https://github.com/Oliv3rmoon/Petunia/issues) · [Changelog](CHANGELOG.md)
+
+<p align="center">
+  <img src="docs/images/quicksilver-release-pace.jpg" width="100%" alt="The Nightshade Family — Official PS5 Release Pace and Release Roadmap">
+</p>
+
+## Official Release Pace (Project Quicksilver & Steady-State Cadence)
+
+Petunia (`PPSA99017`) launches as **Wave 2: Media & Streaming** of the 4-wave **Project Quicksilver** rollout, then runs on the **Monthly Media** lane (**Week 4** of the 4-week rotating drop calendar):
+
+| Wave / Cycle | Apps Shipping | Status / Focus |
+| :--- | :--- | :--- |
+| **Wave 1: Foundation** | **Solanum 1.0: Herbarium** + **NightMount 2.0** | **LIVE Public + Insiders** ([GitHub 1.0.0](https://github.com/Oliv3rmoon/Solanum/releases/tag/1.0.0)) |
+| **Wave 2: Media & Stream** | **Datura 2.0**, **Physalis 2.0**, **Petunia 1.0: Resonance** *(this repo)* | **LIVE on Nightly Insiders** → Public in Solanum **~Dec 8** |
+| **Wave 3: VNs & Classics** | **Dulcamara 3.0: Nocturne**, **Mandrake 2.0: Sovereign** | **LIVE on Nightly Insiders** → Public in Solanum **~Dec 8** |
+| **Wave 4: Flagship Finale** | **Nightshade 2.0.0 × Belladonna 2.0** | **LIVE on Nightly Insiders** → Public in Solanum **~Dec 10** |
+| **Ongoing — Week 4 (Monthly)** | **Dulcamara** *(minor)* + **Physalis** + **Petunia** | Monthly internet radio codecs, UI & Radio Browser polish |
+
+- **24–48h Emergency Hotfixes:** Out-of-band anytime for crashes, Rest Mode failures, broken mounts, or firmware/`kstuff` shifts.
+- **Nightly Insider Early Access (3–5 days early):** Verified `nightly` Discord Insiders receive builds at **[nightly-insider.nightly-ps5.workers.dev](https://nightly-insider.nightly-ps5.workers.dev)** alongside complete GPL-3.0 Corresponding Source.
+- **Public Distribution:** Petunia `v1.0.0`+ ships publicly **1-click inside Solanum** via `https://nightly-store.nightly-ps5.workers.dev` (SHA-256 pinned in `Solanum-Catalog`, public GPL-3.0 source at `/v1/source/petunia/<tag>/`).
+
+---
+
+## Codec & Catalog Foundation (Inherited from ProsperoRadio)
+
+> **Note:** The completed (`[x]`) hardware validation items below record upstream **ProsperoRadio `01.000.010`** baseline tests. **Petunia 1.0: Resonance (`01.002.000`)** passed Linux host/SDK verification and is currently undergoing physical PS5 hardware confirmation via Nightly Insider Early Access.
 
 ProsperoRadio's implemented playback baseline includes the complete interface,
 Radio Browser catalog and search, persistent cache and favorites, native input
@@ -10,7 +38,7 @@ output to stereo instead of claiming unavailable native PS stereo.
 
 New stream formats are enabled in Radio Browser queries only after bounded host
 checks plus on-device playback, stop, station switching, sustained playback,
-and clean lifecycle checks. The current release also passed fault-injected
+and clean lifecycle checks. ProsperoRadio's baseline release (`01.000.010`) also passed fault-injected
 reconnect, underrun, malformed Ogg, HLS discontinuity, and rapid-switch tests.
 This keeps known unsupported codec categories out of the catalog while keeping
 edge-case claims evidence-based. Radio Browser's ambiguous generic `OGG`
